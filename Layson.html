@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile Card</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f3f4f6;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .card {
+      background-color: #fff;
+      width: 300px;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      text-align: center;
+      padding: 20px;
+      transition: transform 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .profile-img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #4A90E2;
+      margin-bottom: 15px;
+    }
+
+    .card h2 {
+      margin: 10px 0 5px;
+      color: #333;
+    }
+
+    .card h4 {
+      margin: 5px 0 15px;
+      color: #777;
+      font-weight: normal;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: #555;
+      line-height: 1.5;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 20px;
+      background-color: #4A90E2;
+      color: white;
+      border-radius: 25px;
+      text-decoration: none;
+      transition: background-color 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #357ABD;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <!-- Replace the image URL below with your own photo -->
+    <img src="c:\Users\23-1901-346\Downloads\Image.jpg" alt="Profile Photo" class="profile-img">
+
+    <h2>Jonathan Layson</h2>
+    <h4>Web Developer</h4>
+    <p>Hello! I’m a web developer who loves building beautiful and functional websites using HTML, CSS, and JavaScript.</p>
+
+    <a href="#" class="btn">Contact Me</a>
+  </div>
+</body>
+</html>
