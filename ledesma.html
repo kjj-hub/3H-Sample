@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Profile Viewer - Rency John S. Ledesma</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body {
+            background: linear-gradient(120deg, #e0eaff 0%, #f4f4f4 100%);
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+        }
+        .profile-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .profile-card {
+            background: #fff;
+            border-radius: 18px;
+            box-shadow: 0 6px 32px rgba(0,60,150,0.12), 0 1.5px 8px rgba(0,0,0,0.06);
+            width: 360px;
+            padding: 36px 28px 28px 28px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            transition: box-shadow 0.3s;
+        }
+        .profile-card:hover {
+            box-shadow: 0 12px 36px rgba(0,60,150,0.18), 0 2px 12px rgba(0,0,0,0.08);
+        }
+        .profile-avatar {
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #0090ff;
+            margin-bottom: 16px;
+            box-shadow: 0 1.5px 8px rgba(0,144,255,0.08);
+        }
+        .profile-name {
+            font-size: 2em;
+            font-weight: 700;
+            color: #222d3a;
+            margin-bottom: 6px;
+            letter-spacing: 0.5px;
+        }
+        .profile-title {
+            color: #0090ff;
+            font-size: 1.18em;
+            margin-bottom: 17px;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+        }
+        .profile-bio {
+            color: #444;
+            font-size: 1.05em;
+            margin-bottom: 22px;
+            padding: 0 8px;
+        }
+        .profile-info {
+            background: #f4f8fd;
+            border-radius: 10px;
+            padding: 18px 14px;
+            text-align: left;
+            margin-top: 12px;
+            box-shadow: 0 1px 4px rgba(0,144,255,0.05);
+        }
+        .profile-info span {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+            font-size: 1em;
+            color: #222d3a;
+        }
+        .profile-info strong {
+            min-width: 90px;
+            color: #0073e6;
+        }
+        .profile-badge {
+            position: absolute;
+            top: 16px;
+            right: -35px;
+            background: linear-gradient(110deg, #0090ff 80%, #00c3ff 100%);
+            color: #fff;
+            font-size: 0.95em;
+            padding: 8px 38px;
+            transform: rotate(20deg);
+            font-weight: 600;
+            box-shadow: 0 2px 8px rgba(0,144,255,0.12);
+            letter-spacing: 1.5px;
+        }
+        .profile-socials {
+            margin-top: 24px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        .profile-socials a {
+            color: #0090ff;
+            text-decoration: none;
+            font-size: 1.3em;
+            transition: color 0.2s;
+        }
+        .profile-socials a:hover {
+            color: #005fa3;
+        }
+        @media (max-width: 450px) {
+            .profile-card {
+                width: 98vw;
+                padding: 15vw 4vw 10vw 4vw;
+            }
+            .profile-badge {
+                font-size: 0.90em;
+                right: -18vw;
+            }
+        }
+    </style>
+    <!-- Font Awesome for social icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+    <div class="profile-container">
+        <div class="profile-card">
+            <div class="profile-badge">VERIFIED</div>
+            <img class="profile-avatar" src="https://scontent.fcgy2-2.fna.fbcdn.net/v/t39.30808-6/503402913_735597838982217_8266333632941403458_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=e1_2nPWAinMQ7kNvwELNt7U&_nc_oc=Adns1MpHoFCn7tjnI9YSMOSW405huT2ruC0KLXcF3kLaTnN7aNgcY_Hvopu8J_slXDs&_nc_zt=23&_nc_ht=scontent.fcgy2-2.fna&_nc_gid=p6tzLmV-m55qL0Uj3hSXSQ&oh=00_Afepp3pfXPZbbUb33Uku8L0kheu7DsjMf8OP7F6s6mf0WQ&oe=690638A4" alt="Profile Avatar">
+            <div class="profile-name">Rency John S. Ledesma</div>
+            <div class="profile-title">Frontend Developer</div>
+            <div class="profile-bio">
+                Passionate about building interactive web experiences and responsive interfaces.<br>
+                Loves <b>JavaScript</b>, <b>UI Design</b>, and coffee ☕.<br>
+                Always curious, always learning.
+            </div>
+            <div class="profile-info">
+                <span><strong>Email:</strong> rencyjohn2904@gmail.com</span>
+                <span><strong>Location:</strong> Bacolod City, Philippines</span>
+                <span><strong>Birthday:</strong> October 29, 2004</span>
+            </div>
+            <div class="profile-socials">
+                <a href="mailto:rencyjohn2904@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
+                <a href="https://www.facebook.com/rencyjohnledesma" target="_blank" title="Facebook"><i class="fab fa-facebook"></i></a>
+                <a href="https://github.com/rencyjohnledesma" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
