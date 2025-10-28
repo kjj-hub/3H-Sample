@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clarence Guanzon - Interior Designer</title>
+    <style>
+        body {
+            font-family: "Poppins", sans-serif;
+            background: linear-gradient(135deg, #f8f8f8, #e6e6e6);
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 50px auto;
+            background: #fff;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #1b1b1b;
+            color: #fff;
+            padding: 40px;
+        }
+
+        .header-text h1 {
+            font-size: 2.5em;
+            margin: 0;
+            letter-spacing: 1px;
+        }
+
+        .header-text h3 {
+            font-weight: 400;
+            color: #bdbdbd;
+            margin-top: 8px;
+            margin-bottom: 20px;
+        }
+
+        .header-text p {
+            margin: 5px 0;
+            color: #ddd;
+        }
+
+        .header-image img {
+            width: 160px;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 10px;
+            border: 3px solid #fff;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        .main-content {
+            display: flex;
+            padding: 50px;
+            gap: 40px;
+        }
+
+        .left, .right {
+            width: 50%;
+        }
+
+        section {
+            margin-bottom: 35px;
+            background: #f9f9f9;
+            border-left: 4px solid #1b1b1b;
+            padding: 20px 25px;
+            border-radius: 6px;
+            transition: all 0.3s ease;
+        }
+
+        section:hover {
+            background: #efefef;
+            transform: translateY(-3px);
+        }
+
+        h2 {
+            font-size: 1.3em;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+            color: #1b1b1b;
+        }
+
+        p {
+            line-height: 1.7;
+            color: #555;
+        }
+
+        @media (max-width: 768px) {
+            .header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .main-content {
+                flex-direction: column;
+                padding: 30px;
+            }
+
+            .left, .right {
+                width: 100%;
+            }
+
+            .header-image img {
+                margin-top: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="header-text">
+                <h1>Clarence Guanzon</h1>
+                <h3>Interior Designer</h3>
+                <p>Phone: 09072779413</p>
+                <p>Email: Guanzonclarence@gmail.com</p>
+            </div>
+            <div class="header-image">
+                <img src="profile.jpg" alt="Profile Photo">
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="left">
+                <section>
+                    <h2>About Me</h2>
+                    <p>Experienced interior designer with a passion for transforming spaces into functional, stylish environments. Skilled in both residential and commercial interiors. I deliver exceptional designs that balance creativity and practicality.</p>
+                </section>
+
+                <section>
+                    <h2>Portfolio Highlights</h2>
+                    <p>Urban Loft Renovation<br>Modern minimal design concept with soft industrial touches and open space aesthetics.</p>
+                </section>
+
+                <section>
+                    <h2>Boutique Hotel Lobby</h2>
+                    <p>Redesigned a boutique hotel lobby with bespoke furniture, ambient lighting, and a cohesive brand-inspired palette.</p>
+                </section>
+            </div>
+
+            <div class="right">
+                <section>
+                    <h2>Services</h2>
+                    <p>Residential & Commercial Design<br>Renovations & Makeovers<br>Consultation & Project Management</p>
+                </section>
+
+                <section>
+                    <h2>Family Home Makeover</h2>
+                    <p>Revamped a suburban home into a modern sanctuary featuring an open-plan layout and natural light optimization.</p>
+                </section>
+
+                <section>
+                    <h2>Creative Workspace</h2>
+                    <p>Designed a vibrant and collaborative workspace for a tech startup with a focus on color psychology and comfort.</p>
+                </section>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
