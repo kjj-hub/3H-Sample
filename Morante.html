@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #f3f4f5;
+  color: #1f1f1f;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 8%;
+  background: #f3f4f5;
+}
+
+.logo {
+  font-weight: 800;
+  font-size: 1.8rem;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #1f1f1f;
+  font-weight: 500;
+}
+
+.btn-header {
+  background: #86c3c1;
+  padding: 10px 20px;
+  border-radius: 8px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 8%;
+  flex-wrap: wrap;
+}
+
+.hero-text h1 {
+  font-size: 2rem;
+  line-height: 1.4;
+}
+
+.hero-text span {
+  color: #1f1f1f;
+  font-weight: 700;
+}
+
+.skills {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  margin: 20px 0;
+  color: #555;
+}
+
+.buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+.btn-outline {
+  border: 1.5px solid #1f1f1f;
+  padding: 10px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #1f1f1f;
+  font-weight: 500;
+}
+
+.btn-filled {
+  background: #86c3c1;
+  padding: 10px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+}
+.hero-image {
+  position: relative;
+  width: 300px;       /* increased size */
+  height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.circle {
+  width: 100%;
+  height: 100%;
+  background: #86c3c1;
+  border-radius: 50%;
+  position: absolute;
+  z-index: 0;
+  top: 0;
+  left: 0;
+}
+
+.hero-image img {
+  width: 260px;       /* slightly smaller than circle */
+  height: 260px;
+  border-radius: 50%;
+  object-fit: cover;  /* ensures image fills circle neatly */
+  position: relative;
+  z-index: 1;
+  border: 5px solid #f3f4f5; /* optional: adds subtle border */
+}
+.hero-image img {
+  image-rendering: -webkit-optimize-contrast; /* improves sharpness */
+  image-rendering: crisp-edges;
+}
+
+
+
+
+    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RONNIE MORANTE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">MM.</div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Portfolios</a></li>
+        <li><a href="#">Testimonials</a></li>
+      </ul>
+    </nav>
+    <a href="#" class="btn-header">Let's Talk.</a>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>HEY, I'M RONNIE, A<br>DEVELOPER </h1></br></h1>
+      <ul class="skills">
+        <li>Developer</li>
+      </ul>
+      <div class="buttons">
+        <a href="#" class="btn-outline">Want to discuss?</a>
+        <a href="#" class="btn-filled">Let's Talk.</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <div class="circle"></div>
+      <img src="C:\Users\23-1481-119\Downloads\IMG_6787.jpeg" alt="RONNIE">
+    </div>
+  </section>
+
+
+</body>
+</html>
